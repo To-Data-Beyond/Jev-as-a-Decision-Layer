@@ -2,6 +2,8 @@
 
 Python examples comparing Jev and OpenAI for structured decisions, routing, and evaluation using synthetic cases.
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. Related video course: [Building and Fine-Tuning Decision Models for AI Agents](https://todatabeyond.com/courses/building-and-fine-tuning-decision-models).
+
 | Script | Example |
 | --- | --- |
 | `model_routing.py` | Model routing policy decisions |
